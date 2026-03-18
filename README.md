@@ -1,4 +1,5 @@
 🖼️ AI Image Caption Generator
+
 📌 Overview
 
 This project is a web-based application that generates descriptive captions for images using a vision-language model. It allows users to upload an image and receive multiple AI-generated captions, along with options to refine them using language models.
@@ -46,7 +47,7 @@ Streamlit Chat
 
 🛠️ How to Run the Project
 1️⃣ Clone the Repository
-git clone https://github.com/your-username/AI_Image_Caption_Generator.git
+git clone https://github.com/PriyaDharsini-Kosuru/AI_Image_Caption_Generator.git
 cd AI_Image_Caption_Generator
 2️⃣ Set Up Virtual Environment
 python -m venv venv
