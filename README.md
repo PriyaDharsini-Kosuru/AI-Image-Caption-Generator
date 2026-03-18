@@ -46,6 +46,7 @@ Streamlit Chat
 ![Full Interface](assets/Screenshot 2025-09-30 190314.png)
 
 🛠️ How to Run the Project
+
 1️⃣ Clone the Repository
 git clone https://github.com/PriyaDharsini-Kosuru/AI_Image_Caption_Generator.git
 cd AI_Image_Caption_Generator
@@ -69,6 +70,7 @@ streamlit run app.py
 After running, open your browser and go to:
 
 http://localhost:8501
+
 🧠 How It Works
 
 The uploaded image is processed using a vision-language model.
@@ -79,13 +81,6 @@ A caption is generated based on visual content.
 
 GPT-2 is optionally used to refine or enhance captions.
 
-📂 Project Structure
-AI_Image_Caption_Generator/
-│── app.py
-│── requirements.txt
-│── assets/
-│   ├── screenshots
-│── README.md
 🧠 Learning Outcomes
 
 Understanding of image captioning using deep learning
